@@ -1,0 +1,139 @@
+body {
+  background-color: #f0f2f5; /* Màu nền xám nhạt để làm nổi bật Card */
+  height: 100vh; /* Chiều cao bằng 100% màn hình hiển thị */
+  display: flex;
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  align-items: center; /* Căn giữa theo chiều dọc */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.booking-container {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  padding: 30px;
+  max-width: 400px;
+  width: 100%;
+}
+.booking-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.booking-header h2 {
+  color: #1a1a1a;
+  font-size: 22px;
+}
+.input-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+.input-field input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+.input-field input:focus {
+  box-shadow: 0 0 0 2px rgba(116, 214, 116, 0.25);
+  outline: none;
+}
+.vehicle-option {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.vehicle-option option:first-child {
+  color: #999;
+  text-align: center;
+}
+.vehicle-option label {
+  display: flex;
+  align-items: center;
+}
+.vehicle-option select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: left;
+  appearance: none;
+}
+.vehicle-option select:focus {
+  box-shadow: 0 0 0 2px rgba(116, 214, 116, 0.25);
+  outline: none;
+}
+.btn-submit button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn-submit button:hover {
+  background-color: #45a049;
+}
+.btn-submit button:focus {
+  background-color: #6bde44;
+  outline: none;
+}
+/*LOGIN SIGNUP PAGE*/
+.forgot-password {
+  text-align: right;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+.forgot-password a,
+.signup-link {
+  color: #4caf50;
+  text-decoration: none;
+}
+.forgot-password a:hover,
+.signup-link:hover {
+  text-decoration: underline;
+}
+/*Authentication page*/
+/* --- CSS CHO TRANG XÁC THỰC OTP --- */
+.otp-inputs {
+  display: flex;
+  justify-content: center; /* Căn giữa 4 ô vuông */
+  gap: 15px; /* Khoảng cách giữa các ô */
+  margin-bottom: 25px;
+}
+
+.otp-box {
+  width: 50px;
+  height: 60px;
+  font-size: 24px; /* Chữ to rõ ràng */
+  font-weight: bold;
+  text-align: center; /* Căn số vào chính giữa ô */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Hiệu ứng sáng viền dùng chung màu xanh lá của app */
+.otp-box:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(116, 214, 116, 0.3);
+}
+
+@media (max-width: 480px) {
+  .booking-container {
+    padding: 20px;
+    max-width: 90%;
+  }
+}

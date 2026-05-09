@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="booking-container">
+        <!-- Booking content goes here -->
+        <header class="booking-header">
+          <h2>Đặt xe ngay</h2>
+          <p>Đồng hành cùng bạn trên mọi cung đường</p>
+        </header>
+        <form class="booking-form" action="#" method="POST">
+          <!-- Booking form fields go here -->
+          <div class="input-field">
+            <label for="pickup">Điểm đón</label>
+            <input
+              type="text"
+              id="pickup"
+              placeholder="Nhập địa chỉ của bạn..."
+              required
+              aria-describedby="pickup"
+            />
+          </div>
+          <div class="input-field">
+            <label for="dropoff">Điểm đến</label>
+            <input
+              type="text"
+              id="dropoff"
+              placeholder="Nhập địa chỉ bạn muốn tới..."
+              required
+              aria-describedby="dropoff"
+            />
+          </div>
+          <div class="vehicle-option">
+            <label for="vehicle">Chọn loại xe</label>
+            <select id="vehicle" required aria-describedby="vehicle">
+              <option value="">-- Xe bạn muốn chọn --</option>
+              <option value="car">Xe hơi</option>
+              <option value="motorbike">Xe máy</option>
+              <option value="bicycle">Xe đạp</option>
+              <option value="bus">Xe giường nằm, xe buýt</option>
+            </select>
+          </div>
+          <div class="btn-submit">
+            <button type="submit">Đặt xe ngay!</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

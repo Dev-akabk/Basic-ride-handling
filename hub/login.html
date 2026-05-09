@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập - Ride Hailing App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="booking-container">
+        <header class="booking-header">
+          <h2>Đăng nhập</h2>
+          <p>Chào mừng bạn quay trở lại</p>
+        </header>
+
+        <form class="booking-form" action="style.html">
+          <!-- Code các ô input Email và Password của bạn ở đây -->
+          <div class="input-field">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Nhập email của bạn..."
+              required
+              aria-describedby="email"
+            />
+          </div>
+          <div class="input-field">
+            <label for="password">Mật khẩu</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Nhập mật khẩu của bạn..."
+              required
+              aria-describedby="password"
+            />
+          </div>
+          <!-- Code dòng Quên mật khẩu ở đây -->
+          <div class="forgot-password">
+            <a href="authenication.html">Quên mật khẩu?</a>
+          </div>
+
+          <!-- Code nút submit ở đây -->
+          <div class="btn-submit">
+            <button type="submit">Đăng nhập</button>
+          </div>
+        </form>
+
+        <!-- Dòng điều hướng Đăng ký -->
+        <div class="redirect-link" style="text-align: center; margin-top: 15px">
+          <p>
+            Chưa có tài khoản?
+            <a href="sign-up.html" class="signup-link">Đăng ký ngay</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

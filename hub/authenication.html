@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xác thực tài khoản</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="booking-container">
+        <header class="booking-header">
+          <h2>Xác thực OTP</h2>
+          <p>Nhập mã gồm 4 chữ số được gửi đến SĐT của bạn</p>
+        </header>
+
+        <form class="booking-form" action="reset-password.html">
+          <!-- Khối chứa 4 ô nhập OTP -->
+          <div class="otp-inputs">
+            <input type="text" maxlength="1" class="otp-box" required />
+            <input type="text" maxlength="1" class="otp-box" required />
+            <input type="text" maxlength="1" class="otp-box" required />
+            <input type="text" maxlength="1" class="otp-box" required />
+          </div>
+
+          <!-- Dùng lại nút Submit -->
+          <div class="btn-submit">
+            <button type="submit">Xác nhận</button>
+          </div>
+        </form>
+
+        <!-- Nút gửi lại mã nếu không nhận được -->
+        <div class="redirect-link" style="margin-top: 20px">
+          <p>Chưa nhận được mã? <a href="#">Gửi lại mã</a></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
